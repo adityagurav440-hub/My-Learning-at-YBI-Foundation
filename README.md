@@ -1,2 +1,3 @@
 # My-Learning-at-YBI-Foundation
-My projects
+i am learning at ybi foundation
+fullstack in ATML
